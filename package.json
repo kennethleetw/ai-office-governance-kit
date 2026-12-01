@@ -1,0 +1,10 @@
+{
+  "name": "ai-office-governance-kit",
+  "version": "0.1.0",
+  "description": "一個人帶 AI 團隊做出每天在用的系統：治理規則、自我檢查、上線檢查與資料來源健康的通用做法",
+  "license": "MIT",
+  "type": "module",
+  "main": "src/index.ts",
+  "scripts": { "test": "vitest run", "typecheck": "tsc --noEmit" },
+  "devDependencies": { "typescript": "5.6.3", "vitest": "2.1.8" }
+}
